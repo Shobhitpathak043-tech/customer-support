@@ -1,6 +1,7 @@
 
 import streamlit as st
 import os
+import pyaudio
 
 from pathlib import Path
 from dotenv import load_dotenv
