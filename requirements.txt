@@ -1,0 +1,10 @@
+
+
+streamlit
+google-genai
+chromadb
+pypdf
+python-dotenv
+SpeechRecognition
+pyttsx3
+PyAudio
